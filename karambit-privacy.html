@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Karambit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .privacy-content h2 {
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            margin-top: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--glass-border);
+            font-weight: 600;
+        }
+        .privacy-content p, .privacy-content li {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+        .privacy-content ul {
+            padding-left: 20px;
+        }
+        .privacy-content li {
+            margin-bottom: 0.5rem;
+        }
+        .privacy-content strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+        .privacy-content a {
+            color: var(--accent-1);
+            text-decoration: none;
+            transition: color 0.2s ease-in-out;
+        }
+        .privacy-content a:hover {
+            color: var(--accent-2);
+            text-decoration: underline;
+        }
+        .privacy-note {
+            background-color: rgba(139, 92, 246, 0.1);
+            padding: 15px;
+            border-left: 4px solid var(--accent-1);
+            border-radius: 0 8px 8px 0;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+        .checkmarks {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin: 1rem 0;
+            padding: 1rem;
+            background: rgba(16, 185, 129, 0.05);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: 8px;
+        }
+        .checkmark-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent-2);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        .privacy-email {
+            display: inline-block;
+            background: rgba(139, 92, 246, 0.1);
+            padding: 8px 16px;
+            border-radius: 8px;
+            color: var(--accent-1);
+            font-weight: 600;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor></div>
+    <div class="cursor-outline" data-cursor></div>
+
+    <!-- Background Elements -->
+    <div class="ambient-bg"></div>
+
+    <!-- Navigation -->
+    <header class="header fade-up">
+        <a href="index.html" class="logo">Gianni<span>.</span></a>
+        <nav class="nav-links">
+            <a href="index.html#work" data-hover class="tab-link">Work</a>
+            <a href="index.html#expertise" data-hover class="tab-link">Expertise</a>
+            <a href="index.html#contact" data-hover class="tab-link">Contact</a>
+            <a href="karambit-privacy.html" data-hover class="tab-link" style="color: var(--text-primary);">Karambit Privacy</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" id="tab-search" placeholder="Search tabs..." class="search-input">
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <section class="section">
+            <div class="project-card fade-up privacy-content">
+                <h1 style="color: var(--accent-1); font-size: 2.5rem; margin-bottom: 0.5rem; font-weight: 700; text-align: center;">Karambit — Privacy Policy</h1>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem;">Welcome to Karambit, a mobile action game developed by heyboiwassup. This Privacy Policy explains how we handle information when you play our game. We are committed to protecting your privacy and being transparent about our practices.</p>
+
+                <h2>1. Information We Do Not Collect</h2>
+                <p>Karambit does not require you to create an account. We do not directly collect, store, or transmit any personally identifiable information such as your name, email address, phone number, or location.</p>
+                
+                <div class="checkmarks">
+                    <div class="checkmark-item">✅ No account registration required</div>
+                    <div class="checkmark-item">✅ No personal data stored on our servers</div>
+                    <div class="checkmark-item">✅ No user profiles created</div>
+                </div>
+
+                <h2>2. Data Stored Locally on Your Device</h2>
+                <p>The game saves the following data locally on your device only using Unity's PlayerPrefs system. This data never leaves your device and is not accessible by us:</p>
+                <ul>
+                    <li><strong>Game Progress:</strong> Your current level, score, unlocked knives, and achievements.</li>
+                    <li><strong>Settings:</strong> Sound and music preferences.</li>
+                </ul>
+
+                <h2>3. Advertising (Google AdMob)</h2>
+                <p>Our game displays advertisements powered by Google AdMob. AdMob may collect and use data to serve personalized or non-personalized ads. This may include:</p>
+                <ul>
+                    <li>Device identifiers (e.g., Advertising ID / IDFA)</li>
+                    <li>IP address and approximate location (country/region level)</li>
+                    <li>Device type, operating system version, and language</li>
+                    <li>Ad interaction data (clicks, impressions)</li>
+                </ul>
+                <p>Ad data collection is governed by Google's own Privacy Policy. You can review it here: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+                <p>Users in the European Economic Area (EEA) and UK will be shown a GDPR consent prompt on first launch. You can choose to receive personalized or non-personalized ads. This consent can be updated at any time from within the app.</p>
+
+                <h2>4. Third-Party Services</h2>
+                <p>Our game integrates the following third-party services, each with their own privacy practices:</p>
+                <ul>
+                    <li><strong>Google AdMob — Advertising:</strong> <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
+                    <li><strong>Google Play Services / Apple Game Center:</strong> <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
+                    <li><strong>Unity Engine — Game Engine:</strong> <a href="https://unity.com/legal/privacy-policy" target="_blank">Privacy Policy</a></li>
+                </ul>
+
+                <h2>5. Children's Privacy</h2>
+                <p>Karambit is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will promptly delete such information.</p>
+
+                <h2>6. Data Security</h2>
+                <p>Since Karambit does not transmit personal data to external servers, the primary security consideration is your device's own security. We recommend keeping your device's operating system up to date. All save data is stored in the app's sandboxed local storage and is not accessible by other apps.</p>
+
+                <h2>7. Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Effective Date". We encourage you to review this page periodically. Continued use of the app after changes constitutes your acceptance of the new policy.</p>
+
+                <h2>8. Contact Us</h2>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please do not hesitate to contact us:</p>
+                <p>
+                    <strong>Developer:</strong> heyboiwassup<br>
+                    <strong>Email:</strong> <a href="mailto:mocciagianni212@gmail.com" class="privacy-email">mocciagianni212@gmail.com</a><br>
+                    <strong>Newgrounds:</strong> <a href="https://heyboiwassup.newgrounds.com/" target="_blank">heyboiwassup.newgrounds.com</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

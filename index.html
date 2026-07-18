@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gianni | Creative Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor></div>
+    <div class="cursor-outline" data-cursor></div>
+
+    <!-- Background Elements -->
+    <div class="ambient-bg"></div>
+
+    <!-- Navigation -->
+    <header class="header fade-up">
+        <a href="index.html" class="logo">Gianni<span>.</span></a>
+        <nav class="nav-links">
+            <a href="#work" data-hover class="tab-link">Work</a>
+            <a href="#expertise" data-hover class="tab-link">Expertise</a>
+            <a href="#contact" data-hover class="tab-link">Contact</a>
+            <a href="karambit-privacy.html" data-hover class="tab-link">Karambit Privacy</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" id="tab-search" placeholder="Search tabs..." class="search-input">
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-label fade-up" style="transition-delay: 0.1s">
+                    <span class="dot"></span> Open to new opportunities
+                </div>
+                <h1 class="hero-title fade-up" style="transition-delay: 0.2s">
+                    Crafting <span class="gradient">digital</span><br>
+                    experiences with <span class="accent">purpose.</span>
+                </h1>
+                <p class="hero-subtitle fade-up" style="transition-delay: 0.3s">
+                    I am a creative developer & software engineer blending modern aesthetics with robust engineering to build web applications that leave a lasting impression.
+                </p>
+                <div class="fade-up" style="transition-delay: 0.4s">
+                    <a href="#work" class="btn" data-hover>
+                        View Projects
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work" class="section">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Selected <span>Works</span></h2>
+            </div>
+            
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <article class="project-card fade-up">
+                    <div class="project-image-wrapper">
+                        <img src="assets/dashboard.png" alt="Aura Platform" class="project-image">
+                    </div>
+                    <h3>Aura Platform</h3>
+                    <p>A next-generation dashboard for visualizing complex datasets in real-time with stunning interactive elements.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">WebGL</span>
+                        <span class="tech-tag">Node.js</span>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card fade-up" style="transition-delay: 0.1s">
+                    <div class="project-image-wrapper">
+                        <img src="assets/ecommerce.png" alt="Nexus E-Commerce" class="project-image">
+                    </div>
+                    <h3>Nexus E-Commerce</h3>
+                    <p>High-performance headless storefront engineered for seamless user experiences and lightning-fast conversions.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Stripe</span>
+                    </div>
+                </article>
+                
+                <!-- Project 3 -->
+                <article class="project-card fade-up" style="transition-delay: 0.2s">
+                    <div class="project-image-wrapper">
+                        <img src="assets/creative.png" alt="Lumina Studio" class="project-image">
+                    </div>
+                    <h3>Lumina Studio</h3>
+                    <p>Award-winning portfolio website featuring advanced scroll animations and custom WebGL shaders.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Vanilla JS</span>
+                        <span class="tech-tag">GSAP</span>
+                        <span class="tech-tag">Three.js</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section id="expertise" class="section">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Core <span>Expertise</span></h2>
+            </div>
+            <div class="expertise-grid">
+                <div class="expertise-item fade-up">
+                    <h3 class="expertise-title">Software Engineering</h3>
+                    <p class="expertise-desc">Building robust, scalable backends and highly interactive frontends using the modern JavaScript ecosystem.</p>
+                </div>
+                <div class="expertise-item fade-up" style="transition-delay: 0.1s">
+                    <h3 class="expertise-title">Game Development</h3>
+                    <p class="expertise-desc">Creating immersive and performant 2D/3D experiences using Unity, C#, and advanced physics engines.</p>
+                </div>
+                <div class="expertise-item fade-up" style="transition-delay: 0.2s">
+                    <h3 class="expertise-title">UI / UX Design</h3>
+                    <p class="expertise-desc">Crafting pixel-perfect, premium user interfaces with a focus on micro-interactions and accessibility.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Let's <span>Connect</span></h2>
+            </div>
+            <div class="project-card fade-up" style="text-align: center; padding: 4rem 2rem;">
+                <h3 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Have an idea in mind?</h3>
+                <p style="font-size: 1.2rem; max-width: 500px; margin: 0 auto 3rem auto;">
+                    I'm currently available for freelance work and open to full-time opportunities.
+                </p>
+                <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                    <a href="mailto:hello@example.com" class="btn" data-hover style="background: var(--accent-1); color: white;">
+                        Say Hello
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                    <a href="https://heyboiwassup.newgrounds.com/" target="_blank" class="btn" data-hover style="background: transparent; border: 1px solid var(--accent-1); color: white;">
+                        Newgrounds
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
